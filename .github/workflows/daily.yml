@@ -33,6 +33,7 @@ jobs:
           START_DATE: '2010-01-01'
           SYMBOLS_FILE: config/symbols.txt
           REQUESTS_PER_MINUTE: '50'
+          FULL_REFRESH_WHEN_ACTIONS_UNAVAILABLE: 'false'
         run: |
           MODE="${{ github.event.inputs.mode || 'incremental' }}"
           python src/pipeline.py --mode "$MODE" --symbols-file "$SYMBOLS_FILE"
