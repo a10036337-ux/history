@@ -1,0 +1,44 @@
+name: Taiwan selected-stock adjusted prices
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: backfill or incremental
+        required: true
+        default: backfill
+        type: choice
+        options: [backfill, incremental]
+  schedule:
+    - cron: '30 10 * * 1-5' # 18:30 Taiwan time, weekdays
+permissions:
+  contents: write
+concurrency:
+  group: tw-stock-data-pipeline
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run pipeline for selected symbols only
+        env:
+          FUGLE_API_KEY: ${{ secrets.FUGLE_API_KEY }}
+          DATA_DIR: data
+          START_DATE: '2010-01-01'
+          SYMBOLS_FILE: config/symbols.txt
+          REQUESTS_PER_MINUTE: '50'
+        run: |
+          MODE="${{ github.event.inputs.mode || 'incremental' }}"
+          python src/pipeline.py --mode "$MODE" --symbols-file "$SYMBOLS_FILE"
+      - name: Commit updated database
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "data: update selected adjusted stocks $(date -u +%F)" && git push)
