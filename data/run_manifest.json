@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-12-12",
+  "run_date": "2026-12-15",
   "mode": "incremental",
   "symbols": 8,
   "selected_symbols": [
@@ -19,13 +19,13 @@
       "status": "UNAVAILABLE_PERMISSION",
       "verified": false,
       "http_status": 403,
-      "error": "403 Client Error: Forbidden for url: https://api.fugle.tw/marketdata/v1.0/stock/corporate-actions/dividends?start_date=2026-11-28&end_date=2026-12-12&sort=asc"
+      "error": "403 Client Error: Forbidden for url: https://api.fugle.tw/marketdata/v1.0/stock/corporate-actions/dividends?start_date=2026-12-01&end_date=2026-12-15&sort=asc"
     },
     "capital_changes": {
       "status": "UNAVAILABLE_PERMISSION",
       "verified": false,
       "http_status": 403,
-      "error": "403 Client Error: Forbidden for url: https://api.fugle.tw/marketdata/v1.0/stock/corporate-actions/capital-changes?start_date=2026-11-28&end_date=2026-12-12&sort=asc"
+      "error": "403 Client Error: Forbidden for url: https://api.fugle.tw/marketdata/v1.0/stock/corporate-actions/capital-changes?start_date=2026-12-01&end_date=2026-12-15&sort=asc"
     },
     "verified": false
   },
@@ -36,65 +36,65 @@
   "results": [
     {
       "symbol": "2330",
-      "rows_fetched": 4152,
-      "from": "2026-11-30",
-      "to": "2026-12-12",
+      "rows_fetched": 4154,
+      "from": "2026-12-01",
+      "to": "2026-12-15",
       "full_refresh": false,
       "corporate_actions_verified": false
     },
     {
       "symbol": "2317",
-      "rows_fetched": 4144,
-      "from": "2026-11-30",
-      "to": "2026-12-12",
+      "rows_fetched": 4146,
+      "from": "2026-12-01",
+      "to": "2026-12-15",
       "full_refresh": false,
       "corporate_actions_verified": false
     },
     {
       "symbol": "2454",
-      "rows_fetched": 4151,
-      "from": "2026-11-30",
-      "to": "2026-12-12",
+      "rows_fetched": 4153,
+      "from": "2026-12-01",
+      "to": "2026-12-15",
       "full_refresh": false,
       "corporate_actions_verified": false
     },
     {
       "symbol": "2382",
-      "rows_fetched": 4152,
-      "from": "2026-11-30",
-      "to": "2026-12-12",
+      "rows_fetched": 4154,
+      "from": "2026-12-01",
+      "to": "2026-12-15",
       "full_refresh": false,
       "corporate_actions_verified": false
     },
     {
       "symbol": "0050",
-      "rows_fetched": 4147,
-      "from": "2026-11-30",
-      "to": "2026-12-12",
+      "rows_fetched": 4149,
+      "from": "2026-12-01",
+      "to": "2026-12-15",
       "full_refresh": false,
       "corporate_actions_verified": false
     },
     {
       "symbol": "0056",
-      "rows_fetched": 4152,
-      "from": "2026-11-30",
-      "to": "2026-12-12",
+      "rows_fetched": 4154,
+      "from": "2026-12-01",
+      "to": "2026-12-15",
       "full_refresh": false,
       "corporate_actions_verified": false
     },
     {
       "symbol": "00878",
-      "rows_fetched": 1558,
-      "from": "2026-11-30",
-      "to": "2026-12-12",
+      "rows_fetched": 1560,
+      "from": "2026-12-01",
+      "to": "2026-12-15",
       "full_refresh": false,
       "corporate_actions_verified": false
     },
     {
       "symbol": "00919",
-      "rows_fetched": 1004,
-      "from": "2026-11-30",
-      "to": "2026-12-12",
+      "rows_fetched": 1006,
+      "from": "2026-12-01",
+      "to": "2026-12-15",
       "full_refresh": false,
       "corporate_actions_verified": false
     }
