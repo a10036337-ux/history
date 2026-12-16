@@ -36,7 +36,7 @@
   "results": [
     {
       "symbol": "2330",
-      "rows_fetched": 4154,
+      "rows_fetched": 4155,
       "from": "2026-12-05",
       "to": "2026-12-16",
       "full_refresh": false,
@@ -44,7 +44,7 @@
     },
     {
       "symbol": "2317",
-      "rows_fetched": 4146,
+      "rows_fetched": 4147,
       "from": "2026-12-05",
       "to": "2026-12-16",
       "full_refresh": false,
@@ -52,7 +52,7 @@
     },
     {
       "symbol": "2454",
-      "rows_fetched": 4153,
+      "rows_fetched": 4154,
       "from": "2026-12-05",
       "to": "2026-12-16",
       "full_refresh": false,
@@ -60,7 +60,7 @@
     },
     {
       "symbol": "2382",
-      "rows_fetched": 4154,
+      "rows_fetched": 4155,
       "from": "2026-12-05",
       "to": "2026-12-16",
       "full_refresh": false,
@@ -68,7 +68,7 @@
     },
     {
       "symbol": "0050",
-      "rows_fetched": 4149,
+      "rows_fetched": 4150,
       "from": "2026-12-05",
       "to": "2026-12-16",
       "full_refresh": false,
@@ -76,7 +76,7 @@
     },
     {
       "symbol": "0056",
-      "rows_fetched": 4154,
+      "rows_fetched": 4155,
       "from": "2026-12-05",
       "to": "2026-12-16",
       "full_refresh": false,
@@ -84,7 +84,7 @@
     },
     {
       "symbol": "00878",
-      "rows_fetched": 1560,
+      "rows_fetched": 1561,
       "from": "2026-12-05",
       "to": "2026-12-16",
       "full_refresh": false,
@@ -92,7 +92,7 @@
     },
     {
       "symbol": "00919",
-      "rows_fetched": 1006,
+      "rows_fetched": 1007,
       "from": "2026-12-05",
       "to": "2026-12-16",
       "full_refresh": false,
